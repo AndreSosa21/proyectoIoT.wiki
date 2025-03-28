@@ -24,14 +24,14 @@ La arquitectura propuesta corresponde a un ecosistema **IoT (Internet de las Cos
 
 El sistema utiliza una red **inalámbrica local (Wi-Fi)** para establecer la conectividad entre los sensores, el microcontrolador y el broker. El protocolo de comunicación principal es **MQTT**, una solución de mensajería tipo *publish/subscribe* optimizada para redes con bajo ancho de banda y dispositivos con recursos limitados.
 
-## Protocolo MQTT
+### Protocolo MQTT
 MQTT es un protocolo que se basa en el modelo de publicación y subscripción; normalmente, en las comunicaciones de red los clientes y servidores se comunican directamente, en cambio, con MQTT, se utiliza un patrón para desacoplar el emisor del mensaje y el receptor, teniendo un tercer componente llamado agente de mensajes que controla la comunicación [2]
 ### Componentes MQTT
 - Cliente: cualquier dispositivo como un servidor o microcontrolador que puede actuar como editor o receptor de mensajes
 - Agente : Sistema que coordina mensajes entre clientes; puede recibir y filtrar los mensajes, identificar los clientes suscritos etc.
 - Conexion : Comunicacion entre clientes y agentes, se hace al enviar el mensaje conectar al agente MQTT.
 
-## Aplicación en el diseño propuesto
+### Aplicación en el diseño propuesto
 
 En el diseño propuesto, MQTT se utiliza para transmitir los datos críticos del proceso industrial de vulcanización desde el microcontrolador hacia el entorno de monitoreo y control:
 
@@ -60,5 +60,11 @@ Con la implementación de este sistema:
 - Se **optimiza el tiempo de respuesta** ante fallos.
 - Se **mejora la trazabilidad** y análisis de los datos históricos.
 
-## Diagrama de flujo del proceso
+### Diagrama de flujo del proceso
+## Proceso de validación
+## Referencias 
+[1] Fundación Descubre, “La vulcanización del caucho,” *Clickmica*, [En línea]. Disponible en: https://clickmica.fundaciondescubre.es/conoce/descubrimientos/la-vulcanizacion-del-caucho/. [Accedido: 27-mar-2025].
+
+[2] Amazon Web Services, “¿Qué es MQTT?,” *AWS*, [En línea]. Disponible en: https://aws.amazon.com/es/what-is/mqtt/. [Accedido: 27-mar-2025].
+
 
