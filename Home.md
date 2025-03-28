@@ -62,6 +62,22 @@ Con la implementación de este sistema:
 
 ### Diagrama de flujo del proceso
 ## Proceso de validación
+### Objetivo de validación
+### Objetivo de la validación
+
+El objetivo de la validación es comprobar la viabilidad del diseño propuesto para el sistema IoT de monitoreo en prensas industriales de vulcanización, utilizando el entorno de simulación Cisco Packet Tracer. Esta validación busca asegurar que los dispositivos pueden comunicarse correctamente dentro de una red inalámbrica local, que los datos pueden transmitirse desde los sensores al microcontrolador y finalmente al sistema de monitoreo, replicando así el flujo real de información en el entorno industrial.
+
+### Topología de red simulada
+
+### Configuración de dispositivos
+-Sensor de temperatura:
+-Sensor humedad:
+- Air coolear y heating element: simulando condiciones de temperatura en la empresa Rubbertech
+-humidificador: simulando condiciones de humedad
+-Home gateway:
+-Servidor
+### Pruebas realizadas
+### Retos encontrados y soluciones
 ## Referencias 
 [1] Fundación Descubre, “La vulcanización del caucho,” *Clickmica*, [En línea]. Disponible en: https://clickmica.fundaciondescubre.es/conoce/descubrimientos/la-vulcanizacion-del-caucho/. [Accedido: 27-mar-2025].
 
