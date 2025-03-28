@@ -71,10 +71,15 @@ El objetivo de la validación es comprobar la viabilidad del diseño propuesto p
 
 ### Configuración de dispositivos
 -Sensor de temperatura:
+
 -Sensor humedad:
-- Air coolear y heating element: simulando condiciones de temperatura en la empresa Rubbertech
+
+-Air coolear y heating element: simulando condiciones de temperatura en la empresa Rubbertech
+
 -humidificador: simulando condiciones de humedad
+
 -Home gateway:
+
 -Servidor
 ### Pruebas realizadas
 ### Retos encontrados y soluciones
