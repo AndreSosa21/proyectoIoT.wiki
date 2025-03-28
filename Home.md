@@ -60,13 +60,13 @@ Con la implementación de este sistema:
 - Se **optimiza el tiempo de respuesta** ante fallos.
 - Se **mejora la trazabilidad** y análisis de los datos históricos.
 
-### Diagrama de flujo del proceso
+### Diagrama de flujo del proceso (falta)
 ## Proceso de validación
 ### Objetivo de la validación
 
 El objetivo de la validación es comprobar la viabilidad del diseño propuesto para el sistema IoT de monitoreo en prensas industriales de vulcanización, utilizando el entorno de simulación Cisco Packet Tracer. Esta validación busca asegurar que los dispositivos pueden comunicarse correctamente dentro de una red inalámbrica local, que los datos pueden transmitirse desde los sensores al microcontrolador y finalmente al sistema de monitoreo, replicando así el flujo real de información en el entorno industrial.
 
-### Topología de red simulada
+### Topología de red simulada(falta)
 
 ### Configuración de dispositivos
 
@@ -93,6 +93,12 @@ El script incluye una función de mapeo para escalar el rango de -100 a 100 °
 Este sensor emplea un enfoque similar al anterior, accediendo a la variable ambiental `"Humidity"` definida en el entorno. El valor obtenido se ajusta dentro del rango 0–100 % y se convierte también a una señal analógica proporcional, enviada por el pin A0. Esto permite simular de forma precisa la humedad relativa presente en la materia prima.
 
 ---
+
+#### 💧 Sensor de presión (falta)
+
+
+---
+
 
 #### 🌬️ Air cooler y 🔥 heating element
 
@@ -159,7 +165,7 @@ Cloud0 (Cloud-PT): Representa la nube o red externa. En este caso, simula la con
 
 
 ### Pruebas realizadas
-### Toma de datos de los sensores :
+#### Toma de datos de los sensores :
 
 ### Retos encontrados y soluciones
 ## Anexos
