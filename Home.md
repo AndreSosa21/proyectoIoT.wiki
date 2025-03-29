@@ -1,4 +1,5 @@
 # Sistema IoT para Monitorear y Controlar Condiciones en Prensas de Fabricación de Caucho
+## Andrea Sosa, Samuel Rodríguez, Samuel Acero, Esteban Díaz 
 
 ## Descripción del Diseño
 
