@@ -59,20 +59,24 @@ Con la implementación de este sistema:
 - Se **optimiza el tiempo de respuesta** ante fallos.
 - Se **mejora la trazabilidad** y análisis de los datos históricos.
 
-### Diagrama de Flujo del Proceso (Falta)
+### Diagrama de Flujo del Proceso 
+![Imagen de WhatsApp 2025-03-28 a las 19 56 27_2871a669](https://github.com/user-attachments/assets/c0f20591-036e-4f50-9aeb-b5971909f768)
+
 ## Proceso de Validación
 
 ### Objetivo de la Validación
 
 El objetivo de la validación es comprobar la viabilidad del diseño propuesto para el sistema IoT de monitoreo en prensas industriales de vulcanización, utilizando el entorno de simulación Cisco Packet Tracer. Esta validación busca asegurar que los dispositivos pueden comunicarse correctamente dentro de una red inalámbrica local, que los datos pueden transmitirse desde los sensores al microcontrolador y finalmente al sistema de monitoreo, replicando así el flujo real de información en el entorno industrial.
 
-### Topología de Red Simulada (Falta)
+### Topología de Red Simulada 
+![image](https://github.com/user-attachments/assets/f21a5d61-a08c-4d65-a87e-6fdd2065f9e7)
 
 ### Configuración de Dispositivos
 
+
 A continuación, se describen las configuraciones realizadas a los dispositivos involucrados en la simulación del sistema IoT en Cisco Packet Tracer, replicando condiciones operativas reales del proceso de vulcanización en la empresa Rubbertec.
 
-![image](https://github.com/user-attachments/assets/f21a5d61-a08c-4d65-a87e-6fdd2065f9e7)
+
 
 ---
 
@@ -94,7 +98,9 @@ Este sensor emplea un enfoque similar al anterior, accediendo a la variable ambi
 
 ---
 
-#### 💧 Sensor de Presión (Falta)
+#### 💧 Sensor de Presión 
+
+![sensro](https://github.com/user-attachments/assets/f5507eb4-0322-4f82-a268-c2c8859e1980)
 
 ---
 
@@ -169,12 +175,25 @@ Para validar el funcionamiento del sistema propuesto, se realizaron pruebas de *
    - En la simulación, la transmisión se refleja en los **logs de consola** y en el **servidor (Server0)**, que está configurado con servicios HTTP y de correo electrónico.  
    - Si la conexión MQTT estuviera habilitada (o se configurara en Packet Tracer con un broker), los datos se publicarían en el tópico correspondiente. Sin embargo, para fines de la validación básica, basta con observar la llegada de la información al servidor o la salida en consola.
 
-### Evidencia de Recolección de Datos (Captura de Pantalla)
+### Evidencia de Recolección de Datos 
 En la siguiente captura de pantalla (o "screenshot") se muestra cómo el **microcontrolador SBC0** registra los valores de **presión, humedad y temperatura** en tiempo real. Asimismo, se puede apreciar cómo estos valores se van actualizando conforme cambian las condiciones ambientales simuladas (por ejemplo, al encender el humidificador, activar el heating element o el air cooler).
 
 ![image](https://github.com/user-attachments/assets/3eb6c9a1-4073-4490-9583-e817a27333b8)
 
 **Figura**: Lectura y recolección de datos de los sensores de presión, humedad y temperatura en la consola de SBC0.
+### conexion exitosa a traves de MQTT
+
+![mqtt1](https://github.com/user-attachments/assets/58132ea4-abd6-46ed-a877-3889fe19e450)
+
+![mqtt2](https://github.com/user-attachments/assets/1787a025-2fda-4372-bb2a-b71ad8261c86)
+
+
+![mqtt3](https://github.com/user-attachments/assets/819887bc-55a1-4ca3-9211-1222e99c1af5)
+
+### Alternativa, envio de datos por correo
+![correo](https://github.com/user-attachments/assets/144ab12f-ed65-489e-8069-d2ace07445fc)
+
+
 
 ### Código de Arduino para la Simulación
 
@@ -242,6 +261,7 @@ if __name__ == "__main__":
     main()
 
 ```
+## Retos presentados
 ## Referencias 
 [1] Fundación Descubre, “La vulcanización del caucho,” *Clickmica*, [En línea]. Disponible en: https://clickmica.fundaciondescubre.es/conoce/descubrimientos/la-vulcanizacion-del-caucho/. [Accedido: 27-mar-2025].
 
