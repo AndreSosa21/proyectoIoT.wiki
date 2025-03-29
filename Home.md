@@ -62,6 +62,8 @@ Con la implementación de este sistema:
 ### Diagrama de Flujo del Proceso 
 ![Imagen de WhatsApp 2025-03-28 a las 19 56 27_2871a669](https://github.com/user-attachments/assets/c0f20591-036e-4f50-9aeb-b5971909f768)
 
+Esta imagen presenta la topología general del sistema IoT para monitorear y controlar las condiciones de las prensas de fabricación de caucho. Este sistema se divide en tres áreas clave: Hardware, Software y MQTT. Los sensores de temperatura, humedad y presión se encuentran en la sección de Hardware, y envían datos al microcontrolador que está programado en la capa de Software. Este microcontrolador se encarga de manejar los actuadores y de comunicar los datos al Broker MQTT utilizando el protocolo de comunicación MQTT. Finalmente, los datos se visualizan en una página HTML que actúa como suscriptor para mostrar el estado de las variables de las prensas en tiempo real.
+
 ## Proceso de Validación
 
 ### Objetivo de la Validación
@@ -70,6 +72,7 @@ El objetivo de la validación es comprobar la viabilidad del diseño propuesto p
 
 ### Topología de Red Simulada 
 ![image](https://github.com/user-attachments/assets/f21a5d61-a08c-4d65-a87e-6fdd2065f9e7)
+
 
 ### Configuración de Dispositivos
 
@@ -185,16 +188,20 @@ En la siguiente captura de pantalla (o "screenshot") se muestra cómo el **micro
 
 ![mqtt1](https://github.com/user-attachments/assets/58132ea4-abd6-46ed-a877-3889fe19e450)
 
+En esta imagen se muestra la configuración del Broker MQTT en el dispositivo PC0. Aquí, el servicio MQTT está activado y se han agregado usuarios autorizados con nombre de usuario y contraseña. Este paso es esencial para asegurar que solo los dispositivos o usuarios autorizados puedan interactuar con el sistema MQTT y recibir los mensajes que se publican desde los sensores a través del microcontrolador.
+
 ![mqtt2](https://github.com/user-attachments/assets/1787a025-2fda-4372-bb2a-b71ad8261c86)
 
+La imagen muestra la interfaz de un Cliente MQTT en el microcontrolador (SB0). Aquí se puede observar cómo se publica un mensaje con datos de temperatura, humedad y presión. El mensaje se envía con el formato adecuado y se publica en el Broker MQTT, que luego distribuye estos datos a los dispositivos suscritos (como la página HTML). Esta parte del proceso es clave para la transmisión de datos en tiempo real entre los sensores y el sistema de monitoreo.
 
 ![mqtt3](https://github.com/user-attachments/assets/819887bc-55a1-4ca3-9211-1222e99c1af5)
+
+La imagen muestra el entorno de programación en el microcontrolador SBC0, donde se observa el código Python que permite la recolección de datos de los sensores de temperatura, humedad y presión. El código también incluye la lógica para evaluar las condiciones de alarma, como temperaturas o niveles de humedad elevados. Si los valores detectados superan los umbrales establecidos, el sistema envía un mensaje de alerta a través del correo electrónico, notificando a los usuarios sobre la condición anómala.
 
 ### Alternativa, envio de datos por correo
 ![correo](https://github.com/user-attachments/assets/144ab12f-ed65-489e-8069-d2ace07445fc)
 
-
-
+La última imagen muestra cómo se envían los datos del sistema desde el microcontrolador. Los valores de temperatura, humedad y presión se publican en el Broker MQTT con el siguiente formato JSON: {"temperature":0, "humidity":78.6, "pressure":94.72}. Este mensaje es recibido por el Broker MQTT y luego se distribuye a todos los suscriptores, como la página HTML que visualiza estos datos en tiempo real.
 
 ## Retos presentados
 Durante el desarrollo del proyecto, surgieron varios desafíos que afectaron tanto la configuración del hardware como el software:
