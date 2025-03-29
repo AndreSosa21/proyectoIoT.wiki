@@ -104,6 +104,8 @@ Este sensor emplea un enfoque similar al anterior, accediendo a la variable ambi
 
 #### 💧 Sensor de Presión 
 
+La imagen muestra un sensor de presión conectado a un dispositivo etiquetado como "Thing". Este componente es crucial para el monitoreo de la presión en el entorno de las prensas. El sensor de presión se encarga de medir los niveles de presión en tiempo real y enviar esta información al sistema central (como el microcontrolador o el broker MQTT) para su procesamiento y visualización. El término "Thing" en la imagen probablemente se refiere a un dispositivo o componente que interactúa con otros sensores y sistemas dentro de la arquitectura IoT, facilitando la recopilación y transmisión de datos del sensor de presión al microcontrolador o servidor de monitoreo.
+
 ![sensro](https://github.com/user-attachments/assets/f5507eb4-0322-4f82-a268-c2c8859e1980)
 
 ---
@@ -202,7 +204,7 @@ La imagen muestra el entorno de programación en el microcontrolador SBC0, donde
 ### Alternativa, envio de datos por correo
 ![correo](https://github.com/user-attachments/assets/144ab12f-ed65-489e-8069-d2ace07445fc)
 
-La última imagen muestra cómo se envían los datos del sistema desde el microcontrolador. Los valores de temperatura, humedad y presión se publican en el Broker MQTT con el siguiente formato JSON: {"temperature":0, "humidity":78.6, "pressure":94.72}. Este mensaje es recibido por el Broker MQTT y luego se distribuye a todos los suscriptores, como la página HTML que visualiza estos datos en tiempo real.
+La última imagen muestra cómo el microcontrolador envía correos electrónicos con los datos recolectados por los sensores, como la temperatura, la humedad y la presión, cuando se detectan condiciones anómalas. El código del microcontrolador utiliza el protocolo SMTP para enviar estos correos. En el ejemplo mostrado, los datos son enviados a la dirección de correo pc@cisco.com, donde se observa un mensaje que contiene la información de la temperatura, humedad y presión en el momento de la alerta, así como un texto indicando si alguna de las condiciones de los sensores ha superado los umbrales establecidos. Esto permite una respuesta rápida ante cualquier desviación de los parámetros normales en las prensas de fabricación.
 
 ## Retos presentados
 Durante el desarrollo del proyecto, surgieron varios desafíos que afectaron tanto la configuración del hardware como el software:
