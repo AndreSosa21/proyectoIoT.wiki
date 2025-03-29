@@ -195,6 +195,32 @@ En la siguiente captura de pantalla (o "screenshot") se muestra cómo el **micro
 
 
 
+
+## Retos presentados
+Durante el desarrollo del proyecto, surgieron varios desafíos que afectaron tanto la configuración del hardware como el software:
+
+1. **Configuración del SBC y función en la LCD**  
+   La configuración del SBC (Single-Board Computer) presentó complicaciones, ya que había una función específica que debía ser mostrada en la pantalla LCD, lo que requería ajustes adicionales para garantizar la correcta visualización.
+
+2. **Sensores descalibrados**  
+   Los sensores utilizados en el proyecto estaban descalibrados, lo que dificultó obtener mediciones precisas de los datos de temperatura, humedad y presión. Este inconveniente se resolvió mediante ajustes en el código y una simulación de datos en lugar de utilizar lecturas físicas reales para la presión.
+
+3. **Problemas con la configuración de correos electrónicos**  
+   Hubo dificultades al configurar el envío de correos electrónicos debido a un fallo al solucionar el DNS. Como solución, se prefirió hacer la conexión mediante la IP directa del servidor para evitar problemas adicionales con la resolución de nombres.
+
+4. **Problemas al realizar la conexión MQTT**  
+   Durante el intento de implementación de MQTT, se presentó un conflicto al instalar tanto el broker como el servidor MQTT en los mismos dispositivos. Esto generó inconvenientes en la comunicación, ya que ambos dispositivos intentaban asumir el mismo rol, lo que resultó en una conexión inestable.
+
+5. **Limitaciones de pines en el SBC**  
+   Inicialmente, se intentó utilizar un IoT Thing para simular un sensor de presión, conectándolo a un pin digital del SBC. Sin embargo, los pines analógicos ya estaban ocupados, lo que impidió realizar lecturas analógicas de manera directa. Como alternativa, se generaron datos aleatorios en el código para simular las lecturas de presión, permitiendo la implementación de alertas y la integración con otros datos, aunque sin realizar mediciones físicas.
+
+6. **Problemas con la visualización en tiempo real mediante Cisco Packet Tracer**  
+   El servidor web integrado en Cisco Packet Tracer no contaba con soporte nativo para procesar mensajes MQTT de manera dinámica, lo que impidió mostrar las alertas y lecturas en tiempo real. A pesar de intentar diversas soluciones, como la reescritura periódica de archivos HTML, no se logró implementar una solución eficaz. Finalmente, se optó por visualizar los datos en el broker y utilizar alertas en tiempo real a través de un sistema de correos electrónicos.
+## Referencias 
+[1] Fundación Descubre, “La vulcanización del caucho,” *Clickmica*, [En línea]. Disponible en: https://clickmica.fundaciondescubre.es/conoce/descubrimientos/la-vulcanizacion-del-caucho/. [Accedido: 27-mar-2025].
+
+[2] Amazon Web Services, “¿Qué es MQTT?,” *AWS*, [En línea]. Disponible en: https://aws.amazon.com/es/what-is/mqtt/. [Accedido: 27-mar-2025].
+## Anexos
 ### Código de Arduino para la Simulación
 
 El siguiente código de Arduino simula la lectura de los valores de temperatura, humedad y presión, y los envía por correo electrónico:
@@ -261,8 +287,3 @@ if __name__ == "__main__":
     main()
 
 ```
-## Retos presentados
-## Referencias 
-[1] Fundación Descubre, “La vulcanización del caucho,” *Clickmica*, [En línea]. Disponible en: https://clickmica.fundaciondescubre.es/conoce/descubrimientos/la-vulcanizacion-del-caucho/. [Accedido: 27-mar-2025].
-
-[2] Amazon Web Services, “¿Qué es MQTT?,” *AWS*, [En línea]. Disponible en: https://aws.amazon.com/es/what-is/mqtt/. [Accedido: 27-mar-2025].
