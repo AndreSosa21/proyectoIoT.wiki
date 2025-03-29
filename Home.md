@@ -72,6 +72,8 @@ El objetivo de la validación es comprobar la viabilidad del diseño propuesto p
 
 A continuación, se describen las configuraciones realizadas a los dispositivos involucrados en la simulación del sistema IoT en Cisco Packet Tracer, replicando condiciones operativas reales del proceso de vulcanización en la empresa Rubbertec.
 
+![image](https://github.com/user-attachments/assets/f21a5d61-a08c-4d65-a87e-6fdd2065f9e7)
+
 ---
 
 #### 🔧 Sensor de Temperatura
@@ -170,7 +172,7 @@ Para validar el funcionamiento del sistema propuesto, se realizaron pruebas de *
 ### Evidencia de Recolección de Datos (Captura de Pantalla)
 En la siguiente captura de pantalla (o "screenshot") se muestra cómo el **microcontrolador SBC0** registra los valores de **presión, humedad y temperatura** en tiempo real. Asimismo, se puede apreciar cómo estos valores se van actualizando conforme cambian las condiciones ambientales simuladas (por ejemplo, al encender el humidificador, activar el heating element o el air cooler).
 
-!![lectura_datos](https://github.com/user-attachments/assets/9974af4d-8843-4576-a159-d880a00c4bc2))
+![image](https://github.com/user-attachments/assets/3eb6c9a1-4073-4490-9583-e817a27333b8)
 
 **Figura**: Lectura y recolección de datos de los sensores de presión, humedad y temperatura en la consola de SBC0.
 
